@@ -1,0 +1,3 @@
+potato 23
+carrot 56
+sugar 45
